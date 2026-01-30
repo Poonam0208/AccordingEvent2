@@ -1,0 +1,53 @@
+body{
+    background-color: #bcbbbe;
+}
+
+.accoPanel h4{
+    margin: 0;
+    background-color: #622569;
+    color: #fff;
+    padding: 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+    position: relative;
+    transition: all 0.4s ease-in-out;
+
+}
+h4.accHead::before{
+    content: '+';
+    position: absolute;
+    right: 8px;
+    top:8px ;
+}
+
+h4.accHead.active::before{
+    content: '-';
+    
+
+
+}
+
+.accoPanel h4.active{
+    background-color: #b8a9c9;
+}
+
+.accoPanel h4:is(:active, :focus, :hover){
+    background-color: #b8a9c9;
+}
+.accoPanel p{
+    margin: 0;
+    border: 1px solid #622569;
+    padding: 15px;
+    display: none;
+}
+
+
+.accoPanel h4.active + p{
+    display: block;
+}
+
+
+
+
+
+
